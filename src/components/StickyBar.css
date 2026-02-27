@@ -1,0 +1,80 @@
+.sticky-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  gap: 0;
+  background-color: var(--primary-maroon);
+  z-index: 99;
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.sticky-btn {
+  flex: 1;
+  padding: 12px;
+  text-align: center;
+  text-decoration: none;
+  color: var(--white);
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.sticky-btn:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+}
+
+.call-btn {
+  background-color: var(--primary-maroon);
+}
+
+.call-btn:hover {
+  background-color: #A01A47;
+}
+
+.whatsapp-btn {
+  background-color: #25D366;
+}
+
+.whatsapp-btn:hover {
+  background-color: #1FAE52;
+}
+
+.directions-btn {
+  background-color: var(--gold);
+  color: var(--text-dark);
+}
+
+.directions-btn:hover {
+  background-color: #C9A227;
+}
+
+@media (max-width: 768px) {
+  .sticky-bar {
+    gap: 0;
+  }
+
+  .sticky-btn {
+    padding: 10px;
+    font-size: 0.8rem;
+  }
+
+  .sticky-btn span {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .sticky-btn {
+    padding: 8px;
+    font-size: 0.75rem;
+  }
+}
